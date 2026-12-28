@@ -181,7 +181,6 @@ flowchart TD
 |----------|---------|
 | `bump-version.yml` | Manually increment version in pom.xml, creates a PR |
 | `delete-old-draft-releases.yml` | Cleans up old draft GitHub releases |
-| `build-dependabot.yml` | Skips builds for Dependabot PRs |
 | `jira-description-to-pr.yml` | Copies JIRA ticket description into PR body |
 | `sync-labels.yml` | Syncs GitHub labels from `.github/labels.yml` |
 
