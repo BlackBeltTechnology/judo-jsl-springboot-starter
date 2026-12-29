@@ -98,13 +98,13 @@ openspec/                  # OpenSpec agentic workflow configuration
 - **Spring Boot 3.5.0** — application framework
 - **JUDO Runtime Core** — domain-driven runtime engine
 - **JUDO PSM Generator SDK** — code generation from Platform-Specific Models
-- **Lombok 1.18.34** — annotation processing (delombok at `generate-sources` phase)
+- **Lombok 1.18.48** — annotation processing (delombok at `generate-sources` phase)
 - **ANTLR 3.2** — parser runtime required by Eclipse Xtext (cannot use >= 3.5)
 
 ### Build & Quality
 - **Maven 3.8.6** with Maven Wrapper
 - **Maven Surefire 3.5.1** — test execution with `--add-opens` JVM args for Java 21 module access
-- **JaCoCo 0.8.12** — code coverage (prepare-agent + report)
+- **JaCoCo 0.8.16** — code coverage (prepare-agent + report)
 - **flatten-maven-plugin 1.3.0** — flattens POM for clean distribution
 - **sign-maven-plugin 1.1.0** — GPG artifact signing
 - **SonarQube** — configured but currently disabled
