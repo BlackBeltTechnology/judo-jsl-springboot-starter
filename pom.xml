@@ -20,8 +20,8 @@
 
         <spring-boot.version>3.5.0</spring-boot.version>
 
-   		<judo-runtime-core-version>2.0.0.20270101_023014_cc4f957f_develop</judo-runtime-core-version>
-        <judo-psm-generator-sdk-core-version>1.0.0.20261231_223335_39acd835_develop</judo-psm-generator-sdk-core-version>
+   		<judo-runtime-core-version>2.0.0.20270101_182711_d1153e89_develop</judo-runtime-core-version>
+        <judo-psm-generator-sdk-core-version>1.0.0.20270101_181121_e560ec7e_develop</judo-psm-generator-sdk-core-version>
         <antlr-runtime-version>3.2</antlr-runtime-version>
 
         <!--suppress UnresolvedMavenProperty -->
